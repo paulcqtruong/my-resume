@@ -49,3 +49,5 @@ footer { margin-top: 56px; padding: 24px 0; border-top: 1px solid var(--line); c
   .job { grid-template-columns: 1fr; gap: 4px; }
   .hero { padding: 48px 0 40px; }
 }
+.eyebrow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.eyebrow a:hover { opacity: 1; color: #fff; }
