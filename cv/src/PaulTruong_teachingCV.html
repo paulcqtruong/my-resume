@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Paul Truong – Teaching CV</title>
+<!--
+  Editable source for cv/PaulTruong_teachingCV.pdf.
+  Rebuild the PDF with: python3 cv/src/build_pdf.py
+-->
+<style>
+  @page { size: A4; margin: 36pt 56pt 48pt 71pt; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+    font-size: 10.1pt;
+    line-height: 1.3;
+    color: #000;
+  }
+  h1 {
+    font-family: Cambria, Caladea, Georgia, serif;
+    font-size: 18pt; font-weight: bold;
+    margin: 0 0 2pt 0; letter-spacing: 0.2pt;
+  }
+  .contact { font-style: italic; font-size: 12pt; color: #262626; line-height: 1.2; }
+  .contact a { color: #0563c1; }
+  h2 {
+    font-size: 12pt; font-weight: bold; color: #44546a;
+    margin: 12pt 0 0 0; padding: 0 0 1pt 0;
+    border-bottom: 0.75pt solid #7f7f7f;
+    break-after: avoid;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  td { border: 0.75pt solid #7f7f7f; vertical-align: top; padding: 2pt 5pt; }
+  .summary td {
+    font-family: "Segoe UI", Carlito, Arial, sans-serif; font-size: 10.6pt;
+    padding: 2pt 5pt 4pt 5pt;
+  }
+  ul { margin: 0; padding-left: 18pt; }
+  li { margin: 0; padding-left: 4pt; }
+  .skills td:first-child { width: 98pt; }
+  .edu td:first-child { width: 43pt; font-style: italic; }
+  .edu td:nth-child(2) { width: 225pt; }
+  .exp { border-top: 0.75pt solid #7f7f7f; }
+  .exp .row { display: flex; border: 0.75pt solid #7f7f7f; border-top: none; }
+  .exp .date { flex: 0 0 63pt; font-style: italic; padding: 6pt 5pt; border-right: 0.75pt solid #7f7f7f; }
+  .exp .role { flex: 1; padding: 6pt 6pt 12pt 6pt; }
+  .role .title { font-weight: bold; }
+  .role .label { font-weight: bold; margin-top: 8pt; }
+  .role .sub { margin-top: 10pt; }
+  .role ul { padding-left: 36pt; margin-top: 3pt; }
+  .role p { margin: 3pt 0 0 0; }
+  .role .methods { margin-top: 8pt; }
+  .role .methods u { text-decoration: underline; }
+  ol.pubs { margin: 3pt 0 0 0; padding-left: 18pt; }
+  ol.pubs li { padding-left: 2pt; }
+  .tail { margin-top: 2pt; }
+</style>
+</head>
+<body>
+
+<h1>PAUL TRUONG</h1>
+<div class="contact">
+  Contact: <a href="tel:0416781799">0416 781 799</a> / <a href="mailto:paul.cq.truong@gmail.com">paul.cq.truong@gmail.com</a><br>
+  Website: <a href="https://www.linkedin.com/in/paulbaotruong">www.linkedin.com/in/paulbaotruong</a>
+</div>
+
+<h2>Summary</h2>
+<table class="summary"><tr><td>
+  Having a combination of the background of academic research with applied ML and extensive
+  commercial experiences in both leading end-to-end delivery of ML &amp; AI projects (more recently
+  generative AI and AI agents) from ideas to production and operating data science teams, including
+  mentoring team members and upskilling engineers in applying AI, I constantly look for new
+  challenges and feel excited for opportunities to learn and grow in the field.
+</td></tr></table>
+
+<h2>Education</h2>
+<table class="edu"><tr>
+  <td>2011-<br>2015</td>
+  <td><b>Doctor of Philosophy (PhD) in Biomedical Engineering</b><br>
+    Thesis: Application of global optimisation, mathematical modelling and machine learning
+    to Terahertz Radiation for skin and breast cancer detection</td>
+  <td>University of Technology Sydney (UTS)</td>
+</tr></table>
+
+<h2>Technical Skills</h2>
+<table class="skills">
+  <tr><td>ML &amp; AI Modelling</td><td>
+    Machine Learning algorithms (both linear and non-linear)<br>
+    Neural Networks: SNNs, CNNs, RNNs and LLMs (Gen AI)</td></tr>
+  <tr><td>Generative AI tech stacks</td><td>
+    Tools: Langchain, Haystack, Trulens, Ragas, QAs evaluation framework<br>
+    APIs: VertexAI, OpenAI</td></tr>
+  <tr><td>Coding</td><td>
+    Proficient (and preferable): Python, SQL, MATLAB<br>
+    Familiar (and comfortable to implement if required): R, Java, Scala, Vue.js, terraform<br>
+    Exposed to: Golang, C++, HTML, CSS</td></tr>
+  <tr><td>Core tech stacks</td><td><ul>
+    <li>Distribution frameworks: Hadoop (storage), Spark (computing), Kafka (streaming)</li>
+    <li>AWS data &amp; machine learning services: ElasticMapReduce, SageMaker, Athena, ECS, Lambda, Bedrock, Rekognition, Comprehend</li>
+    <li>Data / ML workflow management: Airflow, AWS DataPipeline, AWS Glue</li>
+    <li>CI/CD: Docker, Kubernetes, Buildkite, Github Actions, Rancher, GOCD</li>
+    <li>Databases: AWS S3, Postgres, HDFS, ElasticSearch, Redis, Redshift</li>
+    <li>Data visualisation: Jupyter notebook, Zeppelin, Tableau</li>
+  </ul></td></tr>
+  <tr><td>OS</td><td>Linux, Mac, Windows</td></tr>
+</table>
+
+<h2>Experience</h2>
+<div class="exp">
+
+<div class="row"><div class="date">04/2025-<br>present</div><div class="role">
+  <div class="title">Staff Platform Engineer, AI and Gen. AI</div>
+  <div>Commonwealth Bank</div>
+  <div class="label">Responsibility:</div>
+  <ul>
+    <li>Led the development and production rollout of multiple AI agents supporting DevOps operations
+      and tenant support, including a DevSecOps cloud provisioning agent, an AWS DevOps Agent gateway,
+      an MS Teams chatbot for technical support, and automated support ticket resolution</li>
+    <li>Led the adoption of AI solutions for managing codebase vulnerabilities flagged by Wiz, Snyk
+      and SonarQube</li>
+    <li>Tech lead for the development and maintenance of the cloud telemetry data lake, supporting
+      cloud troubleshooting and compliance controls</li>
+  </ul>
+</div></div>
+
+<div class="row"><div class="date">11/2023-<br>04/2025</div><div class="role">
+  <div class="title">Staff Engineer, Data Scientist</div>
+  <div>Culture Amp – The market-leading employee experience platform</div>
+  <div class="label">Responsibility:</div>
+  <ul>
+    <li>Support companywide initiatives to upskill engineers in applying AI for productivity
+      improvement and product development</li>
+    <li>Assist data science leadership on designing and planning their AI strategies through
+      technology and architecture research on generative AI</li>
+    <li>Develop coaching (conversational) applications based on LLMs for product feedback and
+      people science, to support informed decision making</li>
+    <li>Part of the Machine Learning Platform team supporting development of Gen AI powered
+      features (with Google VertexAI) in the company’s product platform: summarisation, topic
+      classification, sentiment analysis, sensitive content detection and semantic search</li>
+  </ul>
+  <div class="label">Achievement:</div>
+  <ul>
+    <li>Built and released an internal coaching application (MVP) with Google VertexAI and RAG
+      for product feedback &amp; people science</li>
+    <li>Led the development effort to successful release of applications leveraging LLMs for topic
+      &amp; sentiment classification, detection of sensitive information in texts, and text
+      summarisation</li>
+  </ul>
+</div></div>
+
+<div class="row"><div class="date">09/2021-<br>10/2023</div><div class="role">
+  <div class="title">Data &amp; AI Manager (09/2022-10/2023)</div>
+  <div>Reejig – An exceptionally fast-growing AI company for workforce management platform</div>
+  <p>Supervised a data team of 10 (data scientists, data analysts and data engineers) overseeing
+    data and AI/ML models for a portfolio of fourteen enterprise clients.</p>
+  <div class="label">Responsibility:</div>
+  <ul>
+    <li>Motivate, mentor, and provide career development guidance to team members</li>
+    <li>Build and lead a high-performing data engineering &amp; AI team</li>
+    <li>Provide technical expertise and guidance to the team</li>
+    <li>Manage staffing, recruitment, and onboarding processes</li>
+    <li>Foster open and effective communication within the data team and with other departments</li>
+    <li>Establish and monitor engineering standards and best practices</li>
+    <li>Plan and prioritise data projects in alignment with company goals</li>
+  </ul>
+  <div class="label">Achievement:</div>
+  <ul>
+    <li>Led the data team in bringing aboard four enterprise customers within four months, including
+      full deployment of data pipelines and implementation of AI applications</li>
+    <li>Established a well-balanced workload for the data team through thorough Sprint planning
+      and prioritisation</li>
+    <li>Established QA and monitoring procedures to guarantee data integrity across clients’ data
+      pipelines</li>
+    <li>Fostered a productive partnership between data engineering and AI modelling</li>
+  </ul>
+
+  <div class="title sub">Senior Machine Learning Engineer, Data &amp; AI Lead (09/2021-09/2022)</div>
+  <div class="label">Responsibility:</div>
+  <ul>
+    <li>Technical lead across data &amp; AI teams, overseeing strategy, execution and mentorship for
+      data science and engineering projects</li>
+    <li>Support &amp; provide coaching to mid/junior data scientists</li>
+    <li>Support the promotion of best practices in AI/ML modelling and data engineering processes</li>
+    <li>Implement strategic initiatives to establish a scalable data platform, incorporating big data
+      cloud services and CI/CD practices</li>
+  </ul>
+  <div class="label">Achievement:</div>
+  <ul>
+    <li>Trained and upskilled all team members to be able to independently manage the
+      Airflow-based pipelines</li>
+    <li>Transformed all manually managed AI/ML pipelines into 100% automation with AWS MWAA
+      (Apache Airflow), Terraform and Buildkite for CI/CD, as owner and main developer</li>
+    <li>Fully automated deployment of the company’s integration and ETL pipelines (from completely
+      manual) via Docker containers, AWS CloudFormation and Buildkite</li>
+    <li>Improved the recall accuracy of the ML model forecasting employees leaving their
+      organisations by 20-30%</li>
+    <li>Awarded employee of the year (2021-2022)</li>
+    <li>Recognised high satisfaction of leadership via team engagement survey (significantly higher
+      than the company’s average)</li>
+  </ul>
+</div></div>
+
+<div class="row"><div class="date">01/2021-<br>08/2021</div><div class="role">
+  <div class="title">Data Science Architect, Head of AI APAC</div>
+  <div>Afiniti – A global company applying AI to improve output of call centres from global
+    enterprises across 20 countries</div>
+  <div class="label">Responsibility:</div>
+  <ul>
+    <li>Leading a team of data scientists and engineers for delivering measurable ML solutions to
+      call centres in APAC and ANZ region</li>
+    <li>Overseeing development/improvement of ML models, deployment and production monitoring</li>
+    <li>Assist Sales and Customer Success teams in sale/delivery cycles to new customers and
+      managing relationship with existing ones</li>
+  </ul>
+  <div class="label">Achievement:</div>
+  <ul>
+    <li>Worked with the global AI leadership team to resolve a prolonged critical modelling
+      performance issue (for 1.5+ year) and successfully saved the most important client for APAC
+      market</li>
+    <li>Effectively facilitated the communications between offshore technical teams and onshore
+      stakeholders or account managers</li>
+    <li>Standardised and brought in productive collaboration between AI teams in the same APAC
+      region</li>
+  </ul>
+</div></div>
+
+<div class="row"><div class="date">11/2018 –<br>12/2020</div><div class="role">
+  <div class="title">Data Scientist (<i>Lead</i>)</div>
+  <div>SafetyCulture – Digital platform for safety and quality inspection</div>
+  <div class="label">Responsibility:</div>
+  <ul>
+    <li>Responsible for leading development and maintenance all ML services across the product
+      platforms</li>
+    <li>Assist engineering leadership team on bringing in best practices to the data science and
+      improving its productivity</li>
+    <li>Work closely with product managers, designers, and engineers on experimenting ideas and
+      developing new ML applications</li>
+    <li>Mentor junior data scientists and upskill software engineers for maintaining ML services</li>
+  </ul>
+  <div class="label">Achievement:</div>
+  <div class="label">Successfully led end-to-end delivery of the following ML applications</div>
+  <ul>
+    <li>Anomaly detection service to recommend customers with alert configurations based on learning
+      historical data from temperature sensors. More than 90% of the recommendations have been used
+      by customers and this ML feature showed a great advantage for solving customers’ challenges
+      in managing a large number of sensors.</li>
+    <li>Improving performance and scalability of the existing NLP-based service that scans customers’
+      paper checklists and translate them into equivalent digital versions in iAuditor platform
+      through improving text classification model (embedding CNN &amp; Random Forest), development of
+      automatic ETL data pipelines for producing training data. The new version is currently
+      responsible for 20% traffic of creating inspection checklists in the platform with evaluated
+      improvement in document conversion accuracy as compared to the legacy one.</li>
+    <li>Supporting Analytics product team to build predictive analytics product roadmap through
+      development of POCs applying time-series forecasting and anomaly detection. With translating
+      complex ML concepts into user-friendly ones, customers’ interest was confirmed through demo
+      and surveys</li>
+    <li>Risk and safety scoring service that utilised all the data collected across the iAuditor
+      platform for risk management and insurance products. This service includes modelling risk
+      contributors and combining them with a Generalised Additive model (GAM) for assessing the
+      overall risk</li>
+  </ul>
+  <div class="label">Driving productivity improvement in the data science team with</div>
+  <ul>
+    <li>Reducing cost and complexity of model deployment through consolidating and standardising
+      data infrastructure for secured data access (via centralised data lake) and ETL data pipelines
+      (e.g. currently take weeks from data scientists to deploy a new ETL pipelines as opposed to
+      months in the past)</li>
+    <li>Resolving lack of supporting infrastructure for data exploration or ad-hoc analysis through
+      rolling out the usage of Zeppelin and Jupyter notebook servers</li>
+    <li>Improving the data science team visibility through introducing a data science project
+      management guideline focusing on promoting proactive communication of data scientists with
+      product and engineering teams, effective documentation and reproducible data/model research</li>
+    <li>Creating the first comprehensive product vision for ML &amp; AI applications for the
+      company</li>
+    <li>Recognised success by the company’s engineering leaders in coaching and bringing new team
+      members up to speed</li>
+  </ul>
+</div></div>
+
+<div class="row"><div class="date">11/2017 –<br>11/2018</div><div class="role">
+  <div class="title">Data Scientist</div>
+  <div>Ailo – Data-powered platform for property management companies</div>
+  <div class="label">Responsibility</div>
+  <ul>
+    <li>Responsible for ETL data pipelines for data readiness in analytics products</li>
+    <li>Delivered the risk and customer churn prediction service applying Random Forest in 6 months</li>
+    <li>Deployed ML pipelines for the prediction service (CI/CD pipeline, scheduler, on-cloud
+      computing resource deployment, monitoring dashboard)</li>
+    <li>Upskilled software engineers in the team for maintenance of the analytics and prediction
+      services</li>
+  </ul>
+  <div class="label">Achievement:</div>
+  <p style="padding-left:18pt">End-to-end delivery of both the ML pipeline for risk &amp; customer
+    churn prediction and the backend analytics database for the new software of the company, which
+    has become the core product of the business and triggered more business and product
+    opportunities that will be built around this ML product.</p>
+</div></div>
+
+<div class="row"><div class="date">03/2016 –<br>10/2017</div><div class="role">
+  <div class="title">Postdoctoral Research Fellow</div>
+  <div>Centre for Health Technologies, University of Technology Sydney (UTS)</div>
+  <div>Terahertz &amp; Optical Technologies Group, The University of Western Australia (UWA)</div>
+  <div class="label">Achievement</div>
+  <ul>
+    <li>Studied machine learning methods for classification of changes in brain activities due to
+      nocturnal hypoglycaemia and driver fatigue through the electroencephalogram (EEG)</li>
+    <li>Investigated the Terahertz radiation for the needs of a new medical innovation for
+      non-invasive breast cancer detection</li>
+    <li>Developed quantitative models (with applying effective medium theory and linear/nonlinear
+      regression) for quantifying the breast tissue composition</li>
+  </ul>
+  <p class="methods"><u>Applied ML methodologies</u>: PCA, Deep Neural Networks (Feedforward NN,
+    Conv NN, Recurrent NN), Bayesian Neural Networks, Logistic Regression, Bayes’ classifiers.</p>
+</div></div>
+
+<div class="row"><div class="date">08/2011 –<br>02/2016</div><div class="role">
+  <div class="title">PhD Candidate &amp; Research Assistant</div>
+  <div>University of Technology Sydney (UTS)</div>
+  <div class="label">Achievement</div>
+  <ul>
+    <li>Studied potential of using the dielectric model parameters for the cancer classification
+      through solid statistical results</li>
+    <li>Developed global optimisation algorithms (grid-search, brand and bound, gradient
+      subsampling) to fitting dielectric Debye models for skin and breast tissue in Terahertz
+      spectral regime</li>
+  </ul>
+  <p class="methods"><u>Applied ML methodologies</u>: SVM and Bayesian neural networks.</p>
+</div></div>
+
+</div>
+
+<h2>Publications</h2>
+<ol class="pubs">
+  <li>Concentration analysis of breast tissue phantoms with terahertz spectroscopy, Biomedical Optics
+    Express, 9(3), p.1334-1349, 2018.</li>
+  <li>Breast Cancer Classification Using Extracted Parameters from a Terahertz Dielectric Model of
+    Human Breast Tissue, 37th International Conference of the IEEE in Medicine and Biology Society
+    (EMBC), Milan (Italy), p. 2804-2807, 2015.</li>
+  <li>A Dielectric Model of Human Breast Tissue in Terahertz Regime, IEEE Transactions on Biomedical
+    Engineering, vol. 62, no. 2, p. 699-707, 2015.</li>
+  <li>The Potential of the Double Debye Parameters to Discriminate Between Basal Cell Carcinoma and
+    Normal Skin, IEEE Transactions on Terahertz Science and Technology, vol.5, no. 6, p. 990-998,
+    2015.</li>
+  <li>Debye Parameter Extraction for Characterizing Interaction of Terahertz Radiation with Human Skin
+    Tissue, IEEE Transactions on Biomedical Engineering, vol. 60, no. 6, p. 1528-1537, 2013.</li>
+</ol>
+<div class="tail">More publications can be view at google scholar.</div>
+
+</body>
+</html>
