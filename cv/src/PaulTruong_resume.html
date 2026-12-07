@@ -72,11 +72,6 @@
   .company { font-weight: 600; color: var(--accent); margin-top: 0.5pt; break-after: avoid; }
   .company .desc { font-weight: 400; color: var(--muted); font-style: italic; }
   .company .desc::before { content: " — "; font-style: normal; color: #9aa3ae; }
-  .job-title.employer { color: var(--accent); }
-  .company .plain { font-weight: 400; color: var(--muted); font-style: italic; }
-  .role { margin-top: 7pt; padding-left: 8pt; border-left: 1.2pt solid var(--rule); }
-  .role .job-head { margin-top: 0; }
-  .role .job-title { font-size: 9.6pt; }
   .intro { margin-top: 3pt; }
   .label {
     font-size: 8pt; font-weight: 700; letter-spacing: 0.6pt; text-transform: uppercase;
@@ -125,11 +120,13 @@
 
 <section class="job">
   <div class="job-head"><span class="job-title">Staff Platform Engineer, AI and Gen AI</span><span class="dates">Apr 2025 – Present</span></div>
-  <div class="company">Commonwealth Bank</div>
+  <div class="company">Commonwealth Bank<span class="desc">Australia’s largest bank</span></div>
   <ul>
+    <li>Provided technical leadership in AI for the crew: coordinated the AI Forum helping support engineers adopt AI and upskill, advocated best practices for building AI agents and AI-powered solutions, and reviewed and endorsed AI solution designs</li>
     <li>Led the development and production rollout of multiple AI agents supporting cloud tenants on AWS, including a cloud telemetry data lake agent and an AWS DevOps Agent gateway</li>
+    <li>Led the migration of legacy agents to the standard AI agent framework to meet AI controls and compliance requirements</li>
     <li>Led the adoption of AI solutions for managing codebase vulnerabilities</li>
-    <li>Tech lead for the development and maintenance of the cloud telemetry data lake, supporting cloud troubleshooting and compliance controls</li>
+    <li>Served as tech lead for the development and maintenance of the cloud telemetry data lake, supporting cloud troubleshooting and compliance controls</li>
   </ul>
   <p class="stack"><b>Core tech stack:</b> AWS services, agentic frameworks, LLMs, agentic guardrails, evaluation and observability, data engineering, Infrastructure as Code</p>
 </section>
@@ -140,7 +137,7 @@
   <ul>
     <li>Part of the technical leadership team in data science and AI, designing and planning AI strategy through technology and architecture research on generative AI</li>
     <li>Developed LLM-based coaching (conversational) applications for product feedback, people science and more, to support informed decision-making</li>
-    <li>Member of the Machine Learning Platform team supporting development of Gen AI-powered features (with Google Vertex AI) in the company’s product platform, focusing on summarisation, topic classification, sentiment analysis, sensitive content detection and semantic search</li>
+    <li>Supported development of Gen AI-powered features (with Google Vertex AI) in the company’s product platform as part of the Machine Learning Platform team, focusing on summarisation, topic classification, sentiment analysis, sensitive content detection and semantic search</li>
     <li>Supported company-wide initiatives to upskill engineers in applying AI for productivity improvement and product development</li>
   </ul>
   <div class="label">Key achievements</div>
@@ -151,40 +148,37 @@
 </section>
 
 <section class="job">
-  <div class="job-head"><span class="job-title employer">Reejig</span><span class="dates">Sep 2021 – Oct 2023</span></div>
-  <div class="company"><span class="plain">A heavily Series A-funded AI company in HR and workforce management</span></div>
+  <div class="job-head"><span class="job-title">Data &amp; AI Manager</span><span class="dates">Sep 2022 – Oct 2023</span></div>
+  <div class="company">Reejig<span class="desc">A heavily Series A-funded AI company in HR and workforce management</span></div>
+  <p class="intro">Led a data team of 10 (data scientists, analysts and engineers) responsible for data and AI/ML models across 14 enterprise clients.</p>
+  <ul>
+    <li>Built, led and mentored a high-performing data engineering and AI team, owning recruitment, onboarding and career development</li>
+    <li>Planned and prioritised data projects in line with company goals, and set engineering standards and best practices</li>
+    <li>Contributed to the company’s long-term data and AI strategy</li>
+  </ul>
+  <div class="label">Key achievements</div>
+  <ul>
+    <li>Onboarded 4 enterprise customers within 4 months, including full deployment of data pipelines (integration and enrichment) and AI applications</li>
+    <li>Established QA and monitoring procedures guaranteeing data integrity across clients’ data pipelines</li>
+    <li>Balanced the team’s workload through sprint planning and built a productive partnership between data engineering and AI modelling</li>
+  </ul>
+</section>
 
-  <div class="role">
-    <div class="job-head"><span class="job-title">Data &amp; AI Manager</span><span class="dates">Sep 2022 – Oct 2023</span></div>
-    <p class="intro">Led a data team of 10 (data scientists, analysts and engineers) responsible for data and AI/ML models across fourteen enterprise clients.</p>
-    <ul>
-      <li>Built, led and mentored a high-performing data engineering and AI team, owning recruitment, onboarding and career development</li>
-      <li>Planned and prioritised data projects in line with company goals, and set engineering standards and best practices</li>
-      <li>Contributed to the company’s long-term data and AI strategy</li>
-    </ul>
-    <div class="label">Key achievements</div>
-    <ul>
-      <li>Onboarded four enterprise customers within four months, including full deployment of data pipelines (integration and enrichment) and AI applications</li>
-      <li>Established QA and monitoring procedures guaranteeing data integrity across clients’ data pipelines</li>
-      <li>Balanced the team’s workload through sprint planning and built a productive partnership between data engineering and AI modelling</li>
-    </ul>
-  </div>
-
-  <div class="role">
-    <div class="job-head"><span class="job-title">Senior Machine Learning Engineer, Data &amp; AI Lead</span><span class="dates">Sep 2021 – Sep 2022</span></div>
-    <p class="intro">Technical lead across the data and AI teams, driving strategy, execution and mentorship.</p>
-    <ul>
-      <li>Established a scalable data platform using big data cloud services and CI/CD practices</li>
-      <li>Promoted AI/ML modelling and data engineering best practices, and mentored less experienced team members</li>
-    </ul>
-    <div class="label">Key achievements</div>
-    <ul>
-      <li>As owner and main developer, automated 100% of the previously manual AI/ML pipelines with AWS MWAA (Apache Airflow), Terraform and Buildkite, and trained the team to run them independently</li>
-      <li>Fully automated deployment of the integration and ETL pipelines using Docker, AWS CloudFormation and Buildkite</li>
-      <li>Improved the recall of the employee attrition forecasting model by 20–30%</li>
-      <li>Awarded Employee of the Year (2021–2022)</li>
-    </ul>
-  </div>
+<section class="job">
+  <div class="job-head"><span class="job-title">Senior Machine Learning Engineer, Data &amp; AI Lead</span><span class="dates">Sep 2021 – Sep 2022</span></div>
+  <div class="company">Reejig</div>
+  <p class="intro">Served as technical lead across the data and AI teams, driving strategy, execution and mentorship.</p>
+  <ul>
+    <li>Established a scalable data platform using big data cloud services and CI/CD practices</li>
+    <li>Promoted AI/ML modelling and data engineering best practices, and mentored less experienced team members</li>
+  </ul>
+  <div class="label">Key achievements</div>
+  <ul>
+    <li>As owner and main developer, automated 100% of the previously manual AI/ML pipelines with AWS MWAA (Apache Airflow), Terraform and Buildkite, and trained the team to run them independently</li>
+    <li>Fully automated deployment of the integration and ETL pipelines using Docker, AWS CloudFormation and Buildkite</li>
+    <li>Improved the recall of the employee attrition forecasting model by 20–30%</li>
+    <li>Awarded Employee of the Year (2021–2022)</li>
+  </ul>
 </section>
 
 <section class="job">
@@ -198,7 +192,7 @@
   </ul>
   <div class="label">Key achievements</div>
   <ul>
-    <li>Key member of the leadership group that successfully retained the company’s largest customer in the APAC region</li>
+    <li>Helped retain the company’s largest customer in the APAC region as a key member of the leadership group</li>
     <li>Facilitated communication between offshore technical teams and onshore stakeholders and account managers</li>
     <li>Standardised and enabled productive collaboration between AI teams within the APAC region</li>
   </ul>
@@ -209,31 +203,28 @@
   <div class="company">SafetyCulture<span class="desc">Digital platform for safety and quality inspection, one of Australia’s unicorns</span></div>
   <ul>
     <li>Led development and maintenance of all ML services across the product platforms</li>
-    <li>Assisted the engineering leadership team in bringing best practices to data science and improving its productivity</li>
-    <li>Worked closely with product managers, designers and engineers to experiment with ideas and develop new ML applications</li>
+    <li>Worked with product managers, designers and engineers to experiment with ideas and build new ML applications</li>
     <li>Mentored junior data scientists and upskilled software engineers to maintain ML services</li>
   </ul>
   <div class="label">Key achievements · End-to-end delivery of ML applications</div>
   <ul>
-    <li><b>Anomaly detection service</b> recommending alert configurations to customers by learning from historical temperature sensor data. Customers adopted more than 90% of the recommendations, and the feature proved a strong advantage in helping customers manage large numbers of sensors.</li>
-    <li><b>NLP document conversion service</b> that scans customers’ paper checklists and translates them into digital equivalents in the iAuditor platform: improved performance and scalability through a better text classification model (embedding CNN and Random Forest) and automated ETL pipelines producing training data. The new version handled 20% of inspection checklist creation traffic on the platform, with measured gains in conversion accuracy over the legacy service.</li>
-    <li><b>Predictive analytics roadmap</b> for the Analytics product team, supported by POCs applying time-series forecasting and anomaly detection; translating complex ML concepts into user-friendly terms, customer interest was confirmed through demos and surveys.</li>
-    <li><b>Risk and safety scoring service</b> using data collected across the iAuditor platform for risk management and insurance products, modelling risk contributors and combining them with a Generalised Additive Model (GAM) to assess overall risk.</li>
+    <li><b>Anomaly detection service</b> recommending sensor alert configurations from historical temperature data, with more than 90% of recommendations adopted by customers</li>
+    <li><b>NLP document conversion service</b> turning paper checklists into digital ones in iAuditor: an improved text classification model (embedding CNN and Random Forest) and automated training-data pipelines raised accuracy, and the new version handled 20% of checklist creation traffic</li>
+    <li><b>Predictive analytics POCs</b> in time-series forecasting and anomaly detection that shaped the Analytics product roadmap, with customer interest confirmed through demos and surveys</li>
+    <li><b>Risk and safety scoring service</b> for risk management and insurance products, combining modelled risk contributors in a Generalised Additive Model (GAM)</li>
   </ul>
   <div class="label">Key achievements · Data science team productivity</div>
   <ul>
-    <li>Reduced the cost and complexity of model deployment by consolidating and standardising data infrastructure for secure data access (a centralised data lake) and ETL pipelines, cutting the time to deploy a new ETL pipeline from months to weeks</li>
-    <li>Rolled out Zeppelin (for Spark) and Jupyter notebook servers, resolving the lack of infrastructure for data exploration and ad-hoc analysis</li>
-    <li>Improved the data science team’s visibility by introducing a project management guideline promoting proactive communication with product and engineering teams, effective documentation and reproducible data/model research</li>
-    <li>Created the company’s first comprehensive product vision for ML and AI applications</li>
-    <li>Recognised by the company’s engineering leaders for success in coaching and bringing new team members up to speed</li>
+    <li>Cut the time to deploy a new ETL pipeline from months to weeks by consolidating data infrastructure into a centralised, secure data lake</li>
+    <li>Rolled out Zeppelin (Spark) and Jupyter notebook servers for data exploration and ad-hoc analysis</li>
+    <li>Introduced a data science project management guideline and created the company’s first product vision for ML and AI applications</li>
   </ul>
 </section>
 
 <section class="job">
   <div class="job-head"><span class="job-title">Data Scientist</span><span class="dates">Nov 2017 – Nov 2018</span></div>
   <div class="company">Ailo<span class="desc">Data-powered platform for property management agencies</span></div>
-  <p class="intro">End-to-end implementation of data engineering and ML solutions in response to specific business requirements.</p>
+  <p class="intro">Implemented end-to-end data engineering and ML solutions in response to specific business requirements.</p>
   <div class="label">Key achievements</div>
   <ul>
     <li>Owned the ETL data pipelines ensuring data readiness for analytics products</li>
@@ -278,8 +269,8 @@
       <span class="k">Context engineering:</span> RAG, MCP, Skills</dd>
 
   <dt>Languages</dt>
-  <dd>Proficient: Python, SQL, MATLAB (data applications); Terraform, AWS CloudFormation (cloud infrastructure)<br>
-      <span class="sub">Familiar: R, Java, Scala, Vue.js · Exposure: Go, C++, HTML, CSS</span></dd>
+  <dd><span class="k">Proficient:</span> Python, SQL, MATLAB (data applications); Terraform, AWS CloudFormation (cloud infrastructure)<br>
+      <span class="k">Familiar:</span> R, Java, Scala, Vue.js <span class="sub">·</span> <span class="k">Exposure:</span> Go, C++, HTML, CSS</dd>
 
   <dt>Data engineering</dt>
   <dd>Hadoop (storage), Spark (compute), Kafka (streaming)</dd>
